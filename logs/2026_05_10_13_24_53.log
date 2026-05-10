@@ -1,0 +1,19 @@
+[ 2026-05-10 13:24:56,713 ] PDFChatbot - INFO - Starting PDF Chatbot Backend...
+[ 2026-05-10 13:24:56,724 ] werkzeug - WARNING -  * Debugger is active!
+[ 2026-05-10 13:24:56,726 ] werkzeug - INFO -  * Debugger PIN: 270-777-344
+[ 2026-05-10 13:24:56,885 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:24:56] "GET / HTTP/1.1" 200 -
+[ 2026-05-10 13:24:56,981 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:24:56] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[ 2026-05-10 13:24:57,233 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:24:57] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+[ 2026-05-10 13:25:03,907 ] PDFChatbot - INFO - User logged in: admin
+[ 2026-05-10 13:25:03,907 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:25:03] "POST /api/v1/auth/login HTTP/1.1" 200 -
+[ 2026-05-10 13:25:26,141 ] PDFChatbot - INFO - File saved: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard_1.pdf
+[ 2026-05-10 13:25:26,141 ] PDFChatbot - INFO - Extracting text from PDF: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard_1.pdf
+[ 2026-05-10 13:25:26,405 ] PDFChatbot - INFO - Extracted 3 pages, 2308 chars
+[ 2026-05-10 13:25:26,405 ] PDFChatbot - INFO - Session created: 3ebfdca7-68b7-4991-b705-33b18f177c6b
+[ 2026-05-10 13:25:26,405 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:25:26] "POST /api/v1/upload HTTP/1.1" 200 -
+[ 2026-05-10 13:25:36,814 ] PDFChatbot - INFO - Descriptive QA: passage retrieved (428 chars, src=document)
+[ 2026-05-10 13:25:36,814 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:25:36] "POST /api/v1/ask/3ebfdca7-68b7-4991-b705-33b18f177c6b HTTP/1.1" 200 -
+[ 2026-05-10 13:25:47,046 ] PDFChatbot - INFO - Descriptive QA: passage retrieved (428 chars, src=document)
+[ 2026-05-10 13:25:47,046 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:25:47] "POST /api/v1/ask/3ebfdca7-68b7-4991-b705-33b18f177c6b HTTP/1.1" 200 -
+[ 2026-05-10 13:26:01,164 ] PDFChatbot - INFO - Descriptive QA: passage retrieved (608 chars, src=document)
+[ 2026-05-10 13:26:01,164 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:26:01] "POST /api/v1/ask/3ebfdca7-68b7-4991-b705-33b18f177c6b HTTP/1.1" 200 -

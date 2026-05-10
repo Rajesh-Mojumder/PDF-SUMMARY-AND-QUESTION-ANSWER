@@ -1,0 +1,32 @@
+[ 2026-05-10 13:00:17,499 ] PDFChatbot - INFO - Starting PDF Chatbot Backend...
+[ 2026-05-10 13:00:17,517 ] werkzeug - WARNING -  * Debugger is active!
+[ 2026-05-10 13:00:17,527 ] werkzeug - INFO -  * Debugger PIN: 270-777-344
+[ 2026-05-10 13:00:30,839 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:00:30] "GET / HTTP/1.1" 200 -
+[ 2026-05-10 13:00:31,179 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:00:31] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[ 2026-05-10 13:00:31,183 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:00:31] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+[ 2026-05-10 13:02:09,623 ] PDFChatbot - INFO - File saved: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard_1.pdf
+[ 2026-05-10 13:02:09,624 ] PDFChatbot - INFO - Extracting text from PDF: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard_1.pdf
+[ 2026-05-10 13:02:10,036 ] PDFChatbot - INFO - Extracted 3 pages, 2308 chars
+[ 2026-05-10 13:02:10,037 ] PDFChatbot - INFO - Session created: 911f3800-3ee4-4206-ba7d-9514feb38488
+[ 2026-05-10 13:02:10,037 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:02:10] "POST /api/v1/upload HTTP/1.1" 200 -
+[ 2026-05-10 13:02:12,992 ] PDFChatbot - INFO - Loading summarizer: facebook/bart-large-cnn
+[ 2026-05-10 13:02:31,008 ] PDFChatbot - INFO - Summarizer loaded successfully
+[ 2026-05-10 13:02:31,008 ] PDFChatbot - INFO - Text chunked into 1 chunks
+[ 2026-05-10 13:02:31,008 ] PDFChatbot - INFO - Summarizing 1 chunks (after noise cleaning)
+[ 2026-05-10 13:02:31,009 ] PDFChatbot - INFO - Summarizing chunk 1
+[ 2026-05-10 13:03:18,295 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:03:18] "GET /api/v1/summarize/911f3800-3ee4-4206-ba7d-9514feb38488 HTTP/1.1" 200 -
+[ 2026-05-10 13:03:53,245 ] PDFChatbot - INFO - Loading QA model: deepset/roberta-base-squad2
+[ 2026-05-10 13:03:55,173 ] PDFChatbot - INFO - QA model loaded successfully
+[ 2026-05-10 13:03:58,869 ] PDFChatbot - INFO - QA: answer found but confidence too low (24.6% < 35%) — withheld
+[ 2026-05-10 13:03:58,919 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:03:58] "POST /api/v1/ask/911f3800-3ee4-4206-ba7d-9514feb38488 HTTP/1.1" 200 -
+[ 2026-05-10 13:04:11,198 ] PDFChatbot - INFO - QA: answer found but confidence too low (8.7% < 35%) — withheld
+[ 2026-05-10 13:04:11,199 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:04:11] "POST /api/v1/ask/911f3800-3ee4-4206-ba7d-9514feb38488 HTTP/1.1" 200 -
+[ 2026-05-10 13:04:20,700 ] PDFChatbot - INFO - [Memory] Stored: 'rajesh' \u2192 'a student' (session 911f3800)
+[ 2026-05-10 13:04:20,701 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:04:20] "POST /api/v1/ask/911f3800-3ee4-4206-ba7d-9514feb38488 HTTP/1.1" 200 -
+[ 2026-05-10 13:04:24,757 ] PDFChatbot - INFO - [Memory] Stored: 'pollock' \u2192 'a faculty' (session 911f3800)
+[ 2026-05-10 13:04:24,758 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:04:24] "POST /api/v1/ask/911f3800-3ee4-4206-ba7d-9514feb38488 HTTP/1.1" 200 -
+[ 2026-05-10 13:04:32,435 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:04:32] "POST /api/v1/ask/911f3800-3ee4-4206-ba7d-9514feb38488 HTTP/1.1" 200 -
+[ 2026-05-10 13:05:26,243 ] PDFChatbot - INFO - QA: answer found but confidence too low (3.3% < 35%) — withheld
+[ 2026-05-10 13:05:26,244 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:05:26] "POST /api/v1/ask/911f3800-3ee4-4206-ba7d-9514feb38488 HTTP/1.1" 200 -
+[ 2026-05-10 13:06:22,228 ] PDFChatbot - INFO - QA: answer found but confidence too low (1.1% < 35%) — withheld
+[ 2026-05-10 13:06:22,229 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:06:22] "POST /api/v1/ask/911f3800-3ee4-4206-ba7d-9514feb38488 HTTP/1.1" 200 -

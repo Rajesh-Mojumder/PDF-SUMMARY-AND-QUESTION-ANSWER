@@ -1,0 +1,25 @@
+[ 2026-05-10 13:11:31,616 ] PDFChatbot - INFO - Starting PDF Chatbot Backend...
+[ 2026-05-10 13:11:31,631 ] werkzeug - WARNING -  * Debugger is active!
+[ 2026-05-10 13:11:31,642 ] werkzeug - INFO -  * Debugger PIN: 270-777-344
+[ 2026-05-10 13:11:31,826 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:11:31] "GET / HTTP/1.1" 200 -
+[ 2026-05-10 13:11:31,914 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:11:31] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[ 2026-05-10 13:11:32,176 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:11:32] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+[ 2026-05-10 13:11:36,084 ] PDFChatbot - INFO - User logged in: admin
+[ 2026-05-10 13:11:36,084 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:11:36] "POST /api/v1/auth/login HTTP/1.1" 200 -
+[ 2026-05-10 13:11:41,415 ] PDFChatbot - INFO - File saved: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard_1.pdf
+[ 2026-05-10 13:11:41,415 ] PDFChatbot - INFO - Extracting text from PDF: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard_1.pdf
+[ 2026-05-10 13:11:41,792 ] PDFChatbot - INFO - Extracted 3 pages, 2308 chars
+[ 2026-05-10 13:11:41,792 ] PDFChatbot - INFO - Session created: e26904eb-1a71-4001-ad66-419aa44950e6
+[ 2026-05-10 13:11:41,792 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:11:41] "POST /api/v1/upload HTTP/1.1" 200 -
+[ 2026-05-10 13:11:50,492 ] PDFChatbot - INFO - Loading QA model: deepset/roberta-base-squad2
+[ 2026-05-10 13:11:51,442 ] PDFChatbot - INFO - QA model loaded successfully
+[ 2026-05-10 13:11:52,215 ] PDFChatbot - INFO - QA answered (raw_score=0.0929, displayed=9.3%, src=document): Bangladesh is a country full of natural beauty, historical significance, and cul
+[ 2026-05-10 13:11:52,215 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:11:52] "POST /api/v1/ask/e26904eb-1a71-4001-ad66-419aa44950e6 HTTP/1.1" 200 -
+[ 2026-05-10 13:12:42,515 ] PDFChatbot - INFO - QA answered (raw_score=0.5327, displayed=53.3%, src=document): vibrant capital city
+[ 2026-05-10 13:12:42,515 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:12:42] "POST /api/v1/ask/e26904eb-1a71-4001-ad66-419aa44950e6 HTTP/1.1" 200 -
+[ 2026-05-10 13:13:02,932 ] PDFChatbot - INFO - QA answered (raw_score=0.8748, displayed=87.5%, src=document): Dhaka
+[ 2026-05-10 13:13:02,932 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:13:02] "POST /api/v1/ask/e26904eb-1a71-4001-ad66-419aa44950e6 HTTP/1.1" 200 -
+[ 2026-05-10 13:13:56,542 ] PDFChatbot - INFO - QA answered (raw_score=0.0662, displayed=6.6%, src=document): crucial for transportation, agriculture, fishing, and daily life
+[ 2026-05-10 13:13:56,542 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:13:56] "POST /api/v1/ask/e26904eb-1a71-4001-ad66-419aa44950e6 HTTP/1.1" 200 -
+[ 2026-05-10 13:14:42,649 ] PDFChatbot - INFO - QA answered (raw_score=0.3428, displayed=34.3%, src=document): the largest mangrove forest in the world
+[ 2026-05-10 13:14:42,649 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:14:42] "POST /api/v1/ask/e26904eb-1a71-4001-ad66-419aa44950e6 HTTP/1.1" 200 -

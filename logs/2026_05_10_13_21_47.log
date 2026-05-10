@@ -1,0 +1,34 @@
+[ 2026-05-10 13:21:52,292 ] PDFChatbot - INFO - Starting PDF Chatbot Backend...
+[ 2026-05-10 13:21:52,302 ] werkzeug - WARNING -  * Debugger is active!
+[ 2026-05-10 13:21:52,353 ] werkzeug - INFO -  * Debugger PIN: 270-777-344
+[ 2026-05-10 13:21:53,600 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:21:53] "GET / HTTP/1.1" 200 -
+[ 2026-05-10 13:21:53,897 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:21:53] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[ 2026-05-10 13:21:53,971 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:21:53] "GET /static/js/app.js HTTP/1.1" 200 -
+[ 2026-05-10 13:21:56,967 ] PDFChatbot - INFO - User logged in: admin
+[ 2026-05-10 13:21:56,968 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:21:56] "POST /api/v1/auth/login HTTP/1.1" 200 -
+[ 2026-05-10 13:22:06,062 ] PDFChatbot - INFO - File saved: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard_1.pdf
+[ 2026-05-10 13:22:06,062 ] PDFChatbot - INFO - Extracting text from PDF: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard_1.pdf
+[ 2026-05-10 13:22:06,253 ] PDFChatbot - INFO - Extracted 3 pages, 2308 chars
+[ 2026-05-10 13:22:06,253 ] PDFChatbot - INFO - Session created: 42a204b3-9afa-4ec0-a268-01243e0707f9
+[ 2026-05-10 13:22:06,263 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:22:06] "POST /api/v1/upload HTTP/1.1" 200 -
+[ 2026-05-10 13:22:18,393 ] PDFChatbot - INFO - Descriptive QA: passage retrieved (594 chars, src=document)
+[ 2026-05-10 13:22:18,393 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:22:18] "POST /api/v1/ask/42a204b3-9afa-4ec0-a268-01243e0707f9 HTTP/1.1" 200 -
+[ 2026-05-10 13:22:30,630 ] PDFChatbot - INFO - Descriptive QA: passage retrieved (608 chars, src=document)
+[ 2026-05-10 13:22:30,630 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:22:30] "POST /api/v1/ask/42a204b3-9afa-4ec0-a268-01243e0707f9 HTTP/1.1" 200 -
+[ 2026-05-10 13:22:34,947 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:22:34] "GET / HTTP/1.1" 200 -
+[ 2026-05-10 13:22:35,313 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:22:35] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[ 2026-05-10 13:22:35,313 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:22:35] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+[ 2026-05-10 13:22:41,303 ] PDFChatbot - INFO - File saved: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard_1.pdf
+[ 2026-05-10 13:22:41,303 ] PDFChatbot - INFO - Extracting text from PDF: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard_1.pdf
+[ 2026-05-10 13:22:41,469 ] PDFChatbot - INFO - Extracted 3 pages, 2308 chars
+[ 2026-05-10 13:22:41,469 ] PDFChatbot - INFO - Session created: 4a40b0bb-d108-405f-a6fb-62c7f6164f54
+[ 2026-05-10 13:22:41,469 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:22:41] "POST /api/v1/upload HTTP/1.1" 200 -
+[ 2026-05-10 13:22:47,887 ] PDFChatbot - INFO - Descriptive QA: passage retrieved (594 chars, src=document)
+[ 2026-05-10 13:22:47,887 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:22:47] "POST /api/v1/ask/4a40b0bb-d108-405f-a6fb-62c7f6164f54 HTTP/1.1" 200 -
+[ 2026-05-10 13:22:58,665 ] PDFChatbot - INFO - Descriptive QA: passage retrieved (428 chars, src=document)
+[ 2026-05-10 13:22:58,665 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:22:58] "POST /api/v1/ask/4a40b0bb-d108-405f-a6fb-62c7f6164f54 HTTP/1.1" 200 -
+[ 2026-05-10 13:23:14,347 ] PDFChatbot - INFO - Loading QA model: deepset/roberta-base-squad2
+[ 2026-05-10 13:23:15,056 ] PDFChatbot - INFO - QA model loaded successfully
+[ 2026-05-10 13:23:15,820 ] PDFChatbot - INFO - Factual QA: no answer above floor (score=0.0025)
+[ 2026-05-10 13:23:15,830 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 13:23:15] "POST /api/v1/ask/4a40b0bb-d108-405f-a6fb-62c7f6164f54 HTTP/1.1" 200 -
+[ 2026-05-10 13:24:30,270 ] werkzeug - INFO -  * Detected change in 'D:\\CCOMADL\\PDF SUMMARY PROJECT\\ml-project\\src\\pipeline\\qa_pipeline.py', reloading

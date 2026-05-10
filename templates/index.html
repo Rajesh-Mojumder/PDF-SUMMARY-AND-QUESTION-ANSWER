@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PDF Chatbot — AI-Powered Q&A</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- ── Login Screen ─────────────────────────────────────────── -->
+  <div id="login-screen" class="screen active">
+    <div class="login-card">
+      <div class="logo">
+        <div class="logo-icon">📄</div>
+        <h1>PDF Chatbot</h1>
+        <p>AI-powered document Q&amp;A</p>
+      </div>
+      <div id="login-error" class="alert alert-error hidden"></div>
+      <div class="form-group">
+        <label>Username</label>
+        <input id="username" type="text" placeholder="admin" autocomplete="username" />
+      </div>
+      <div class="form-group">
+        <label>Password</label>
+        <input id="password" type="password" placeholder="••••••••" autocomplete="current-password" />
+      </div>
+      <button class="btn btn-primary btn-full" onclick="login()">Sign In</button>
+      <p class="hint">Default: admin / admin123</p>
+    </div>
+  </div>
+
+  <!-- ── Main App ─────────────────────────────────────────────── -->
+  <div id="app-screen" class="screen">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="logo-sm">📄 PDF Chatbot</div>
+        <button class="btn btn-ghost" onclick="logout()" title="Logout">⏻</button>
+      </div>
+
+      <div class="upload-zone" id="upload-zone">
+        <div class="upload-icon">📁</div>
+        <p>Drop PDF/TXT here<br/>or click to browse</p>
+        <input type="file" id="file-input" accept=".pdf,.txt" style="display:none" onchange="handleFileSelect(event)" />
+      </div>
+
+      <div id="doc-info" class="doc-info hidden">
+        <div class="doc-badge">
+          <span class="doc-icon">📄</span>
+          <div>
+            <div id="doc-name" class="doc-name">—</div>
+            <div id="doc-meta" class="doc-meta">—</div>
+          </div>
+        </div>
+        <button class="btn btn-outline btn-sm" onclick="requestSummary()">📋 Summarize</button>
+        <button class="btn btn-outline btn-sm" onclick="viewMemory()" style="margin-top:6px">🧠 View Memory</button>
+      </div>
+
+      <div class="sidebar-footer">
+        <div id="status-badge" class="status-badge idle">● Idle</div>
+      </div>
+    </aside>
+
+    <!-- Chat Area -->
+    <main class="chat-area">
+      <div class="chat-header">
+        <h2 id="chat-title">Upload a document to begin</h2>
+        <div id="session-id-badge" class="session-badge hidden"></div>
+      </div>
+
+      <div class="messages" id="messages">
+        <div class="welcome-msg">
+          <div class="welcome-icon">🤖</div>
+          <h3>Hello! I'm your PDF Assistant.</h3>
+          <p>Upload a PDF or TXT file from the sidebar, then ask me anything about it.</p>
+          <ul>
+            <li>📋 Auto-summarize documents (noise-resilient)</li>
+            <li>❓ Answer questions with 35%+ confidence</li>
+            <li>🧠 Remembers facts you type — e.g. <em>"Rajesh is a faculty at CUB"</em></li>
+            <li>🗑️ Forget facts — e.g. <em>"forget Rajesh"</em> or <em>"forget everything"</em></li>
+            <li>✏️ Update facts — e.g. <em>"update Rajesh to student at BRACU"</em></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="input-bar">
+        <input
+          id="question-input"
+          type="text"
+          placeholder="Ask a question about your document…"
+          disabled
+          onkeydown="if(event.key==='Enter') sendQuestion()"
+        />
+        <button id="send-btn" class="btn btn-primary" onclick="sendQuestion()" disabled>Send ➤</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

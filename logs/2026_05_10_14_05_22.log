@@ -1,0 +1,255 @@
+[ 2026-05-10 14:05:26,560 ] PDFChatbot - INFO - Starting PDF Chatbot Backend...
+[ 2026-05-10 14:05:26,576 ] werkzeug - WARNING -  * Debugger is active!
+[ 2026-05-10 14:05:26,586 ] werkzeug - INFO -  * Debugger PIN: 270-777-344
+[ 2026-05-10 14:05:40,336 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:05:40] "GET / HTTP/1.1" 200 -
+[ 2026-05-10 14:05:40,702 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:05:40] "GET /static/css/style.css HTTP/1.1" 200 -
+[ 2026-05-10 14:05:40,742 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:05:40] "GET /static/js/app.js HTTP/1.1" 200 -
+[ 2026-05-10 14:06:02,071 ] PDFChatbot - INFO - File saved: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard_1.pdf
+[ 2026-05-10 14:06:02,304 ] PDFChatbot - INFO - Extracting text from PDF: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard_1.pdf
+[ 2026-05-10 14:06:02,537 ] PDFChatbot - INFO - Extracted 3 pages, 2308 chars
+[ 2026-05-10 14:06:02,537 ] PDFChatbot - INFO - Session created: 17265a54-7bf1-42ec-b1ac-2107e7f649c2
+[ 2026-05-10 14:06:02,537 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:06:02] "POST /api/v1/upload HTTP/1.1" 200 -
+[ 2026-05-10 14:06:11,247 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:06:11] "POST /api/v1/ask/17265a54-7bf1-42ec-b1ac-2107e7f649c2 HTTP/1.1" 200 -
+[ 2026-05-10 14:06:17,657 ] PDFChatbot - INFO - Loading QA model: deepset/roberta-base-squad2
+[ 2026-05-10 14:06:18,371 ] PDFChatbot - INFO - QA model loaded successfully
+[ 2026-05-10 14:06:19,147 ] PDFChatbot - INFO - QA answered (raw_score=0.2171, displayed=21.7%, src=document): a beautiful country in South Asia
+[ 2026-05-10 14:06:19,621 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:06:19] "POST /api/v1/ask/17265a54-7bf1-42ec-b1ac-2107e7f649c2 HTTP/1.1" 200 -
+[ 2026-05-10 14:06:56,671 ] PDFChatbot - INFO - QA answered (raw_score=0.3890, displayed=38.9%, src=document): the largest mangrove forest in the world
+[ 2026-05-10 14:06:57,021 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:06:57] "POST /api/v1/ask/17265a54-7bf1-42ec-b1ac-2107e7f649c2 HTTP/1.1" 200 -
+[ 2026-05-10 14:07:29,664 ] PDFChatbot - INFO - QA answered (raw_score=0.6487, displayed=64.9%, src=document): Dhaka
+[ 2026-05-10 14:07:29,998 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:07:29] "POST /api/v1/ask/17265a54-7bf1-42ec-b1ac-2107e7f649c2 HTTP/1.1" 200 -
+[ 2026-05-10 14:07:40,065 ] PDFChatbot - INFO - Loading summarizer: facebook/bart-large-cnn
+[ 2026-05-10 14:07:44,121 ] PDFChatbot - INFO - Summarizer loaded successfully
+[ 2026-05-10 14:07:44,121 ] PDFChatbot - INFO - Text chunked into 1 chunks
+[ 2026-05-10 14:07:44,121 ] PDFChatbot - INFO - Summarizing 1 chunks (after noise cleaning)
+[ 2026-05-10 14:07:44,121 ] PDFChatbot - INFO - Summarizing chunk 1
+[ 2026-05-10 14:08:05,488 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:05] "GET /api/v1/summarize/17265a54-7bf1-42ec-b1ac-2107e7f649c2 HTTP/1.1" 200 -
+[ 2026-05-10 14:08:25,531 ] PDFChatbot - INFO - QA: no confident answer found (best_score=0.0004)
+[ 2026-05-10 14:08:25,531 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:25] "POST /api/v1/ask/17265a54-7bf1-42ec-b1ac-2107e7f649c2 HTTP/1.1" 200 -
+[ 2026-05-10 14:08:57,965 ] PDFChatbot - INFO - [Memory] Set 'Pollock' \u2192 'a bracu faculty member'
+[ 2026-05-10 14:08:58,047 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:58] "POST /api/v1/ask/17265a54-7bf1-42ec-b1ac-2107e7f649c2 HTTP/1.1" 200 -
+[ 2026-05-10 14:09:07,476 ] PDFChatbot - INFO - [Memory] Set 'Rajesh' \u2192 'a cub faculty member'
+[ 2026-05-10 14:09:07,477 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:09:07] "POST /api/v1/ask/17265a54-7bf1-42ec-b1ac-2107e7f649c2 HTTP/1.1" 200 -
+[ 2026-05-10 14:09:21,215 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:09:21] "POST /api/v1/ask/17265a54-7bf1-42ec-b1ac-2107e7f649c2 HTTP/1.1" 200 -
+[ 2026-05-10 14:09:35,472 ] PDFChatbot - INFO - QA answered (raw_score=0.0424, displayed=4.2%, src=memory): bracu faculty member
+[ 2026-05-10 14:09:35,822 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:09:35] "POST /api/v1/ask/17265a54-7bf1-42ec-b1ac-2107e7f649c2 HTTP/1.1" 200 -
+[ 2026-05-10 14:09:57,905 ] PDFChatbot - INFO - QA: no confident answer found (best_score=0.0048)
+[ 2026-05-10 14:09:57,905 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:09:57] "POST /api/v1/ask/17265a54-7bf1-42ec-b1ac-2107e7f649c2 HTTP/1.1" 200 -
+[ 2026-05-10 14:10:08,217 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:08] "GET /api/v1/memory/17265a54-7bf1-42ec-b1ac-2107e7f649c2 HTTP/1.1" 200 -
+[ 2026-05-10 14:10:22,739 ] PDFChatbot - INFO - File saved: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Easy.pdf
+[ 2026-05-10 14:10:22,739 ] PDFChatbot - INFO - Extracting text from PDF: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Easy.pdf
+[ 2026-05-10 14:10:22,883 ] PDFChatbot - INFO - Extracted 1 pages, 2438 chars
+[ 2026-05-10 14:10:22,883 ] PDFChatbot - INFO - Session created: d188bc99-d531-41d0-9acc-533ceacb33b6
+[ 2026-05-10 14:10:22,883 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:22] "POST /api/v1/upload HTTP/1.1" 200 -
+[ 2026-05-10 14:10:32,447 ] PDFChatbot - INFO - [Memory] Set 'Pollock' \u2192 'a bracu faculty member'
+[ 2026-05-10 14:10:32,447 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:32] "POST /api/v1/ask/d188bc99-d531-41d0-9acc-533ceacb33b6 HTTP/1.1" 200 -
+[ 2026-05-10 14:10:43,216 ] PDFChatbot - INFO - [Memory] Set 'Rajesh' \u2192 'a cub faculty member'
+[ 2026-05-10 14:10:43,216 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:43] "POST /api/v1/ask/d188bc99-d531-41d0-9acc-533ceacb33b6 HTTP/1.1" 200 -
+[ 2026-05-10 14:10:49,398 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:49] "POST /api/v1/ask/d188bc99-d531-41d0-9acc-533ceacb33b6 HTTP/1.1" 200 -
+[ 2026-05-10 14:11:01,906 ] PDFChatbot - INFO - [Memory] Deleted 1 entries for 'pollock credentials'
+[ 2026-05-10 14:11:01,906 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:11:01] "POST /api/v1/ask/d188bc99-d531-41d0-9acc-533ceacb33b6 HTTP/1.1" 200 -
+[ 2026-05-10 14:11:09,756 ] PDFChatbot - INFO - QA: no confident answer found (best_score=0.0002)
+[ 2026-05-10 14:11:09,756 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:11:09] "POST /api/v1/ask/d188bc99-d531-41d0-9acc-533ceacb33b6 HTTP/1.1" 200 -
+[ 2026-05-10 14:11:25,134 ] PDFChatbot - INFO - [Memory] Set 'Pollock' \u2192 'a bracu faculty member'
+[ 2026-05-10 14:11:25,134 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:11:25] "POST /api/v1/ask/d188bc99-d531-41d0-9acc-533ceacb33b6 HTTP/1.1" 200 -
+[ 2026-05-10 14:11:30,323 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:11:30] "POST /api/v1/ask/d188bc99-d531-41d0-9acc-533ceacb33b6 HTTP/1.1" 200 -
+[ 2026-05-10 14:11:44,584 ] PDFChatbot - INFO - [Memory] Deleted 1 entries for 'pollock credentials'
+[ 2026-05-10 14:11:44,584 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:11:44] "POST /api/v1/ask/d188bc99-d531-41d0-9acc-533ceacb33b6 HTTP/1.1" 200 -
+[ 2026-05-10 14:11:54,407 ] PDFChatbot - INFO - QA answered (raw_score=0.0289, displayed=2.9%, src=document): crucial for transportation, agriculture, fishing, and daily life
+[ 2026-05-10 14:11:54,806 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:11:54] "POST /api/v1/ask/d188bc99-d531-41d0-9acc-533ceacb33b6 HTTP/1.1" 200 -
+[ 2026-05-10 14:36:54,418 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:36:54] "GET / HTTP/1.1" 200 -
+[ 2026-05-10 14:36:54,677 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:36:54] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[ 2026-05-10 14:36:54,762 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:36:54] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+[ 2026-05-10 14:37:01,559 ] PDFChatbot - INFO - User logged in: admin
+[ 2026-05-10 14:37:01,559 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:37:01] "POST /api/v1/auth/login HTTP/1.1" 200 -
+[ 2026-05-10 14:38:17,053 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:38:17] "GET / HTTP/1.1" 200 -
+[ 2026-05-10 14:38:17,317 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:38:17] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[ 2026-05-10 14:38:17,396 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:38:17] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+[ 2026-05-10 14:38:18,678 ] PDFChatbot - INFO - User logged in: admin
+[ 2026-05-10 14:38:18,679 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:38:18] "POST /api/v1/auth/login HTTP/1.1" 200 -
+[ 2026-05-10 14:38:23,988 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:38:23] "GET / HTTP/1.1" 200 -
+[ 2026-05-10 14:38:24,236 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:38:24] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[ 2026-05-10 14:38:24,327 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:38:24] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+[ 2026-05-10 14:40:29,854 ] PDFChatbot - INFO - User logged in: admin
+[ 2026-05-10 14:40:29,854 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:40:29] "POST /api/v1/auth/login HTTP/1.1" 200 -
+[ 2026-05-10 14:40:41,964 ] PDFChatbot - INFO - File saved: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard.pdf
+[ 2026-05-10 14:40:41,964 ] PDFChatbot - INFO - Extracting text from PDF: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard.pdf
+[ 2026-05-10 14:40:42,169 ] PDFChatbot - INFO - Extracted 3 pages, 2308 chars
+[ 2026-05-10 14:40:42,169 ] PDFChatbot - INFO - Session created: 371c11a6-c271-4366-8f4f-6e3a0e687542
+[ 2026-05-10 14:40:42,170 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:40:42] "POST /api/v1/upload HTTP/1.1" 200 -
+[ 2026-05-10 14:41:06,392 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:41:06] "GET / HTTP/1.1" 200 -
+[ 2026-05-10 14:41:06,662 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:41:06] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[ 2026-05-10 14:41:06,758 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:41:06] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+[ 2026-05-10 14:42:14,426 ] PDFChatbot - INFO - File saved: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard.pdf
+[ 2026-05-10 14:42:14,427 ] PDFChatbot - INFO - Extracting text from PDF: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard.pdf
+[ 2026-05-10 14:42:14,689 ] PDFChatbot - INFO - Extracted 3 pages, 2308 chars
+[ 2026-05-10 14:42:14,690 ] PDFChatbot - INFO - Session created: e999340b-55bf-41a9-a31b-3ab51bdb16f8
+[ 2026-05-10 14:42:14,690 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:42:14] "POST /api/v1/upload HTTP/1.1" 200 -
+[ 2026-05-10 14:42:34,739 ] PDFChatbot - INFO - Text chunked into 1 chunks
+[ 2026-05-10 14:42:34,739 ] PDFChatbot - INFO - Summarizing 1 chunks (after noise cleaning)
+[ 2026-05-10 14:42:34,739 ] PDFChatbot - INFO - Summarizing chunk 1
+[ 2026-05-10 14:42:42,422 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:42:42] "GET /api/v1/summarize/e999340b-55bf-41a9-a31b-3ab51bdb16f8 HTTP/1.1" 200 -
+[ 2026-05-10 14:43:06,411 ] PDFChatbot - INFO - QA answered (raw_score=0.8693, displayed=86.9%, src=document): Dhaka
+[ 2026-05-10 14:43:06,840 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:43:06] "POST /api/v1/ask/e999340b-55bf-41a9-a31b-3ab51bdb16f8 HTTP/1.1" 200 -
+[ 2026-05-10 14:43:19,133 ] PDFChatbot - INFO - QA answered (raw_score=0.3890, displayed=38.9%, src=document): the largest mangrove forest in the world
+[ 2026-05-10 14:43:19,525 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:43:19] "POST /api/v1/ask/e999340b-55bf-41a9-a31b-3ab51bdb16f8 HTTP/1.1" 200 -
+[ 2026-05-10 14:44:01,624 ] PDFChatbot - INFO - [Memory] Set 'Promil' \u2192 'student'
+[ 2026-05-10 14:44:01,625 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:44:01] "POST /api/v1/ask/e999340b-55bf-41a9-a31b-3ab51bdb16f8 HTTP/1.1" 200 -
+[ 2026-05-10 14:44:13,978 ] PDFChatbot - INFO - QA answered (raw_score=0.0585, displayed=5.9%, src=document): Promil is student Bangladesh
+[ 2026-05-10 14:44:14,408 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:44:14] "POST /api/v1/ask/e999340b-55bf-41a9-a31b-3ab51bdb16f8 HTTP/1.1" 200 -
+[ 2026-05-10 14:44:30,683 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:44:30] "GET / HTTP/1.1" 200 -
+[ 2026-05-10 14:44:31,046 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:44:31] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[ 2026-05-10 14:44:31,046 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:44:31] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+[ 2026-05-10 14:44:33,977 ] PDFChatbot - INFO - File saved: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard.pdf
+[ 2026-05-10 14:44:33,977 ] PDFChatbot - INFO - Extracting text from PDF: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard.pdf
+[ 2026-05-10 14:44:34,196 ] PDFChatbot - INFO - Extracted 3 pages, 2308 chars
+[ 2026-05-10 14:44:34,196 ] PDFChatbot - INFO - Session created: 72e9a76a-cad8-493e-b26f-e29abc5f8e06
+[ 2026-05-10 14:44:34,196 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:44:34] "POST /api/v1/upload HTTP/1.1" 200 -
+[ 2026-05-10 14:44:41,668 ] PDFChatbot - INFO - QA: no confident answer found (best_score=0.0003)
+[ 2026-05-10 14:44:41,669 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:44:41] "POST /api/v1/ask/72e9a76a-cad8-493e-b26f-e29abc5f8e06 HTTP/1.1" 200 -
+[ 2026-05-10 14:45:02,497 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:45:02] "GET / HTTP/1.1" 200 -
+[ 2026-05-10 14:45:02,848 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:45:02] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[ 2026-05-10 14:45:02,848 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:45:02] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+[ 2026-05-10 14:45:40,004 ] PDFChatbot - INFO - File saved: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard.pdf
+[ 2026-05-10 14:45:40,004 ] PDFChatbot - INFO - Extracting text from PDF: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard.pdf
+[ 2026-05-10 14:45:40,436 ] PDFChatbot - INFO - Extracted 3 pages, 2308 chars
+[ 2026-05-10 14:45:40,436 ] PDFChatbot - INFO - Session created: 69032441-0f04-49df-8cb4-cf1cc04acaad
+[ 2026-05-10 14:45:40,437 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:45:40] "POST /api/v1/upload HTTP/1.1" 200 -
+[ 2026-05-10 14:45:57,041 ] PDFChatbot - INFO - Text chunked into 1 chunks
+[ 2026-05-10 14:45:57,042 ] PDFChatbot - INFO - Summarizing 1 chunks (after noise cleaning)
+[ 2026-05-10 14:45:57,042 ] PDFChatbot - INFO - Summarizing chunk 1
+[ 2026-05-10 14:46:04,959 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:46:04] "GET /api/v1/summarize/69032441-0f04-49df-8cb4-cf1cc04acaad HTTP/1.1" 200 -
+[ 2026-05-10 14:46:22,507 ] PDFChatbot - INFO - QA answered (raw_score=0.9149, displayed=91.5%, src=document): Dhaka
+[ 2026-05-10 14:46:22,868 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:46:22] "POST /api/v1/ask/69032441-0f04-49df-8cb4-cf1cc04acaad HTTP/1.1" 200 -
+[ 2026-05-10 14:46:39,956 ] PDFChatbot - INFO - QA answered (raw_score=0.3428, displayed=34.3%, src=document): the largest mangrove forest in the world
+[ 2026-05-10 14:46:54,986 ] PDFChatbot - WARNING - Claude rewrite failed: HTTPSConnectionPool(host='api.anthropic.com', port=443): Max retries exceeded with url: /v1/messages (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.anthropic.com', port=443) at 0x22b89302770>, 'Connection to api.anthropic.com timed out. (connect timeout=15)'))
+[ 2026-05-10 14:46:54,988 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:46:54] "POST /api/v1/ask/69032441-0f04-49df-8cb4-cf1cc04acaad HTTP/1.1" 200 -
+[ 2026-05-10 14:47:24,412 ] PDFChatbot - INFO - QA answered (raw_score=0.0271, displayed=2.7%, src=document): Royal Bengal Tiger
+[ 2026-05-10 14:47:24,418 ] PDFChatbot - WARNING - Claude rewrite failed: HTTPSConnectionPool(host='api.anthropic.com', port=443): Max retries exceeded with url: /v1/messages (Caused by NameResolutionError("HTTPSConnection(host='api.anthropic.com', port=443): Failed to resolve 'api.anthropic.com' ([Errno 11001] getaddrinfo failed)"))
+[ 2026-05-10 14:47:24,419 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:47:24] "POST /api/v1/ask/69032441-0f04-49df-8cb4-cf1cc04acaad HTTP/1.1" 200 -
+[ 2026-05-10 14:47:43,866 ] PDFChatbot - INFO - QA: no confident answer found (best_score=0.0003)
+[ 2026-05-10 14:47:43,867 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:47:43] "POST /api/v1/ask/69032441-0f04-49df-8cb4-cf1cc04acaad HTTP/1.1" 200 -
+[ 2026-05-10 14:47:53,012 ] PDFChatbot - INFO - QA answered (raw_score=0.1531, displayed=15.3%, src=document): Royal Bengal Tiger
+[ 2026-05-10 14:47:53,018 ] PDFChatbot - WARNING - Claude rewrite failed: HTTPSConnectionPool(host='api.anthropic.com', port=443): Max retries exceeded with url: /v1/messages (Caused by NameResolutionError("HTTPSConnection(host='api.anthropic.com', port=443): Failed to resolve 'api.anthropic.com' ([Errno 11001] getaddrinfo failed)"))
+[ 2026-05-10 14:47:53,019 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:47:53] "POST /api/v1/ask/69032441-0f04-49df-8cb4-cf1cc04acaad HTTP/1.1" 200 -
+[ 2026-05-10 14:48:07,925 ] PDFChatbot - INFO - QA: no confident answer found (best_score=0.0085)
+[ 2026-05-10 14:48:07,926 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:48:07] "POST /api/v1/ask/69032441-0f04-49df-8cb4-cf1cc04acaad HTTP/1.1" 200 -
+[ 2026-05-10 14:48:17,182 ] PDFChatbot - INFO - [Memory] Set 'Abdul' \u2192 'a student'
+[ 2026-05-10 14:48:17,183 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:48:17] "POST /api/v1/ask/69032441-0f04-49df-8cb4-cf1cc04acaad HTTP/1.1" 200 -
+[ 2026-05-10 14:48:25,159 ] PDFChatbot - INFO - QA answered (raw_score=0.1545, displayed=15.4%, src=memory): Abdul is a student
+[ 2026-05-10 14:48:25,163 ] PDFChatbot - WARNING - Claude rewrite failed: HTTPSConnectionPool(host='api.anthropic.com', port=443): Max retries exceeded with url: /v1/messages (Caused by NameResolutionError("HTTPSConnection(host='api.anthropic.com', port=443): Failed to resolve 'api.anthropic.com' ([Errno 11001] getaddrinfo failed)"))
+[ 2026-05-10 14:48:25,165 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:48:25] "POST /api/v1/ask/69032441-0f04-49df-8cb4-cf1cc04acaad HTTP/1.1" 200 -
+[ 2026-05-10 14:48:36,982 ] PDFChatbot - INFO - QA answered (raw_score=0.2791, displayed=27.9%, src=memory): a student
+[ 2026-05-10 14:48:36,987 ] PDFChatbot - WARNING - Claude rewrite failed: HTTPSConnectionPool(host='api.anthropic.com', port=443): Max retries exceeded with url: /v1/messages (Caused by NameResolutionError("HTTPSConnection(host='api.anthropic.com', port=443): Failed to resolve 'api.anthropic.com' ([Errno 11001] getaddrinfo failed)"))
+[ 2026-05-10 14:48:36,989 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:48:36] "POST /api/v1/ask/69032441-0f04-49df-8cb4-cf1cc04acaad HTTP/1.1" 200 -
+[ 2026-05-10 14:48:50,120 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:48:50] "GET / HTTP/1.1" 200 -
+[ 2026-05-10 14:48:50,557 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:48:50] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[ 2026-05-10 14:48:50,558 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:48:50] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+[ 2026-05-10 14:48:55,145 ] PDFChatbot - INFO - File saved: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard.pdf
+[ 2026-05-10 14:48:55,145 ] PDFChatbot - INFO - Extracting text from PDF: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard.pdf
+[ 2026-05-10 14:48:55,703 ] PDFChatbot - INFO - Extracted 3 pages, 2308 chars
+[ 2026-05-10 14:48:55,704 ] PDFChatbot - INFO - Session created: 48e2c330-4fff-47a2-8e12-cfc183db04a5
+[ 2026-05-10 14:48:55,706 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:48:55] "POST /api/v1/upload HTTP/1.1" 200 -
+[ 2026-05-10 14:49:03,868 ] PDFChatbot - INFO - QA: no confident answer found (best_score=0.0085)
+[ 2026-05-10 14:49:03,870 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:49:03] "POST /api/v1/ask/48e2c330-4fff-47a2-8e12-cfc183db04a5 HTTP/1.1" 200 -
+[ 2026-05-10 14:49:10,762 ] PDFChatbot - INFO - QA answered (raw_score=0.0819, displayed=8.2%, src=document): Royal Bengal Tiger
+[ 2026-05-10 14:49:10,764 ] PDFChatbot - WARNING - Claude rewrite failed: HTTPSConnectionPool(host='api.anthropic.com', port=443): Max retries exceeded with url: /v1/messages (Caused by NameResolutionError("HTTPSConnection(host='api.anthropic.com', port=443): Failed to resolve 'api.anthropic.com' ([Errno 11001] getaddrinfo failed)"))
+[ 2026-05-10 14:49:10,765 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:49:10] "POST /api/v1/ask/48e2c330-4fff-47a2-8e12-cfc183db04a5 HTTP/1.1" 200 -
+[ 2026-05-10 14:49:18,687 ] PDFChatbot - INFO - QA answered (raw_score=0.1207, displayed=12.1%, src=document): Royal Bengal Tiger
+[ 2026-05-10 14:49:18,690 ] PDFChatbot - WARNING - Claude rewrite failed: HTTPSConnectionPool(host='api.anthropic.com', port=443): Max retries exceeded with url: /v1/messages (Caused by NameResolutionError("HTTPSConnection(host='api.anthropic.com', port=443): Failed to resolve 'api.anthropic.com' ([Errno 11001] getaddrinfo failed)"))
+[ 2026-05-10 14:49:18,691 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:49:18] "POST /api/v1/ask/48e2c330-4fff-47a2-8e12-cfc183db04a5 HTTP/1.1" 200 -
+[ 2026-05-10 14:49:26,028 ] PDFChatbot - INFO - QA answered (raw_score=0.0952, displayed=9.5%, src=document): Royal Bengal Tiger
+[ 2026-05-10 14:49:26,032 ] PDFChatbot - WARNING - Claude rewrite failed: HTTPSConnectionPool(host='api.anthropic.com', port=443): Max retries exceeded with url: /v1/messages (Caused by NameResolutionError("HTTPSConnection(host='api.anthropic.com', port=443): Failed to resolve 'api.anthropic.com' ([Errno 11001] getaddrinfo failed)"))
+[ 2026-05-10 14:49:26,033 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:49:26] "POST /api/v1/ask/48e2c330-4fff-47a2-8e12-cfc183db04a5 HTTP/1.1" 200 -
+[ 2026-05-10 14:49:34,350 ] PDFChatbot - INFO - QA answered (raw_score=0.2019, displayed=20.2%, src=document): Royal Bengal Tiger
+[ 2026-05-10 14:49:34,353 ] PDFChatbot - WARNING - Claude rewrite failed: HTTPSConnectionPool(host='api.anthropic.com', port=443): Max retries exceeded with url: /v1/messages (Caused by NameResolutionError("HTTPSConnection(host='api.anthropic.com', port=443): Failed to resolve 'api.anthropic.com' ([Errno 11001] getaddrinfo failed)"))
+[ 2026-05-10 14:49:34,353 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:49:34] "POST /api/v1/ask/48e2c330-4fff-47a2-8e12-cfc183db04a5 HTTP/1.1" 200 -
+[ 2026-05-10 14:49:45,932 ] PDFChatbot - INFO - QA answered (raw_score=0.0544, displayed=5.4%, src=document): Royal Bengal Tiger
+[ 2026-05-10 14:49:45,935 ] PDFChatbot - WARNING - Claude rewrite failed: HTTPSConnectionPool(host='api.anthropic.com', port=443): Max retries exceeded with url: /v1/messages (Caused by NameResolutionError("HTTPSConnection(host='api.anthropic.com', port=443): Failed to resolve 'api.anthropic.com' ([Errno 11001] getaddrinfo failed)"))
+[ 2026-05-10 14:49:45,936 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:49:45] "POST /api/v1/ask/48e2c330-4fff-47a2-8e12-cfc183db04a5 HTTP/1.1" 200 -
+[ 2026-05-10 14:49:49,867 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:49:49] "GET / HTTP/1.1" 200 -
+[ 2026-05-10 14:49:50,134 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:49:50] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[ 2026-05-10 14:49:50,229 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:49:50] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+[ 2026-05-10 14:49:53,847 ] PDFChatbot - INFO - File saved: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard.pdf
+[ 2026-05-10 14:49:53,848 ] PDFChatbot - INFO - Extracting text from PDF: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard.pdf
+[ 2026-05-10 14:49:54,127 ] PDFChatbot - INFO - Extracted 3 pages, 2308 chars
+[ 2026-05-10 14:49:54,128 ] PDFChatbot - INFO - Session created: bc202d23-3c6b-4e39-ae8c-7cc76f424506
+[ 2026-05-10 14:49:54,128 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:49:54] "POST /api/v1/upload HTTP/1.1" 200 -
+[ 2026-05-10 14:50:00,837 ] PDFChatbot - INFO - QA: no confident answer found (best_score=0.0085)
+[ 2026-05-10 14:50:00,837 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:50:00] "POST /api/v1/ask/bc202d23-3c6b-4e39-ae8c-7cc76f424506 HTTP/1.1" 200 -
+[ 2026-05-10 14:50:08,380 ] PDFChatbot - INFO - QA answered (raw_score=0.0544, displayed=5.4%, src=document): Royal Bengal Tiger
+[ 2026-05-10 14:50:08,837 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:50:08] "POST /api/v1/ask/bc202d23-3c6b-4e39-ae8c-7cc76f424506 HTTP/1.1" 200 -
+[ 2026-05-10 14:50:17,742 ] PDFChatbot - INFO - QA: no confident answer found (best_score=0.0003)
+[ 2026-05-10 14:50:17,743 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:50:17] "POST /api/v1/ask/bc202d23-3c6b-4e39-ae8c-7cc76f424506 HTTP/1.1" 200 -
+[ 2026-05-10 14:50:27,852 ] PDFChatbot - INFO - [Memory] Set 'Abdul' \u2192 'a student'
+[ 2026-05-10 14:50:27,853 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:50:27] "POST /api/v1/ask/bc202d23-3c6b-4e39-ae8c-7cc76f424506 HTTP/1.1" 200 -
+[ 2026-05-10 14:50:34,329 ] PDFChatbot - INFO - [Memory] Set 'Pollock' \u2192 'a teacher'
+[ 2026-05-10 14:50:34,329 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:50:34] "POST /api/v1/ask/bc202d23-3c6b-4e39-ae8c-7cc76f424506 HTTP/1.1" 200 -
+[ 2026-05-10 14:50:43,798 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:50:43] "POST /api/v1/ask/bc202d23-3c6b-4e39-ae8c-7cc76f424506 HTTP/1.1" 200 -
+[ 2026-05-10 14:50:57,598 ] PDFChatbot - INFO - [Memory] Deleted 1 entries for 'pollock credentials'
+[ 2026-05-10 14:50:57,598 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:50:57] "POST /api/v1/ask/bc202d23-3c6b-4e39-ae8c-7cc76f424506 HTTP/1.1" 200 -
+[ 2026-05-10 14:51:03,914 ] PDFChatbot - INFO - QA: no confident answer found (best_score=0.0014)
+[ 2026-05-10 14:51:03,915 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:51:03] "POST /api/v1/ask/bc202d23-3c6b-4e39-ae8c-7cc76f424506 HTTP/1.1" 200 -
+[ 2026-05-10 14:51:09,321 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:51:09] "POST /api/v1/ask/bc202d23-3c6b-4e39-ae8c-7cc76f424506 HTTP/1.1" 200 -
+[ 2026-05-10 14:51:16,485 ] PDFChatbot - INFO - QA: no confident answer found (best_score=0.0000)
+[ 2026-05-10 14:51:16,486 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:51:16] "POST /api/v1/ask/bc202d23-3c6b-4e39-ae8c-7cc76f424506 HTTP/1.1" 200 -
+[ 2026-05-10 14:51:36,639 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:51:36] "GET / HTTP/1.1" 200 -
+[ 2026-05-10 14:51:36,909 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:51:36] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[ 2026-05-10 14:51:36,988 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:51:36] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+[ 2026-05-10 14:51:52,075 ] PDFChatbot - INFO - File saved: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard.pdf
+[ 2026-05-10 14:51:52,075 ] PDFChatbot - INFO - Extracting text from PDF: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard.pdf
+[ 2026-05-10 14:51:52,285 ] PDFChatbot - INFO - Extracted 3 pages, 2308 chars
+[ 2026-05-10 14:51:52,285 ] PDFChatbot - INFO - Session created: 4c52ebb8-469c-47fd-8744-024898d3f1be
+[ 2026-05-10 14:51:52,286 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:51:52] "POST /api/v1/upload HTTP/1.1" 200 -
+[ 2026-05-10 14:51:55,154 ] PDFChatbot - INFO - Text chunked into 1 chunks
+[ 2026-05-10 14:51:55,154 ] PDFChatbot - INFO - Summarizing 1 chunks (after noise cleaning)
+[ 2026-05-10 14:51:55,154 ] PDFChatbot - INFO - Summarizing chunk 1
+[ 2026-05-10 14:52:02,659 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:52:02] "GET /api/v1/summarize/4c52ebb8-469c-47fd-8744-024898d3f1be HTTP/1.1" 200 -
+[ 2026-05-10 14:52:20,291 ] PDFChatbot - INFO - QA answered (raw_score=0.9149, displayed=91.5%, src=document): Dhaka
+[ 2026-05-10 14:52:20,628 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:52:20] "POST /api/v1/ask/4c52ebb8-469c-47fd-8744-024898d3f1be HTTP/1.1" 200 -
+[ 2026-05-10 14:52:35,848 ] PDFChatbot - INFO - QA answered (raw_score=0.3428, displayed=34.3%, src=document): the largest mangrove forest in the world
+[ 2026-05-10 14:52:36,191 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:52:36] "POST /api/v1/ask/4c52ebb8-469c-47fd-8744-024898d3f1be HTTP/1.1" 200 -
+[ 2026-05-10 14:53:03,708 ] PDFChatbot - INFO - QA: no confident answer found (best_score=0.0003)
+[ 2026-05-10 14:53:03,709 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:53:03] "POST /api/v1/ask/4c52ebb8-469c-47fd-8744-024898d3f1be HTTP/1.1" 200 -
+[ 2026-05-10 14:53:16,949 ] PDFChatbot - INFO - QA: no confident answer found (best_score=0.0085)
+[ 2026-05-10 14:53:16,950 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:53:16] "POST /api/v1/ask/4c52ebb8-469c-47fd-8744-024898d3f1be HTTP/1.1" 200 -
+[ 2026-05-10 14:53:35,721 ] PDFChatbot - INFO - [Memory] Set 'Pollock' \u2192 'a faculty'
+[ 2026-05-10 14:53:35,721 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:53:35] "POST /api/v1/ask/4c52ebb8-469c-47fd-8744-024898d3f1be HTTP/1.1" 200 -
+[ 2026-05-10 14:53:49,614 ] PDFChatbot - INFO - [Memory] Set 'Abdul' \u2192 'a student'
+[ 2026-05-10 14:53:49,614 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:53:49] "POST /api/v1/ask/4c52ebb8-469c-47fd-8744-024898d3f1be HTTP/1.1" 200 -
+[ 2026-05-10 14:54:04,084 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:54:04] "POST /api/v1/ask/4c52ebb8-469c-47fd-8744-024898d3f1be HTTP/1.1" 200 -
+[ 2026-05-10 14:54:23,657 ] PDFChatbot - INFO - [Memory] Deleted 1 entries for 'abdul credentials'
+[ 2026-05-10 14:54:23,658 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:54:23] "POST /api/v1/ask/4c52ebb8-469c-47fd-8744-024898d3f1be HTTP/1.1" 200 -
+[ 2026-05-10 14:54:34,686 ] PDFChatbot - INFO - QA: no confident answer found (best_score=0.0000)
+[ 2026-05-10 14:54:34,687 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:54:34] "POST /api/v1/ask/4c52ebb8-469c-47fd-8744-024898d3f1be HTTP/1.1" 200 -
+[ 2026-05-10 15:04:19,659 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 15:04:19] "GET / HTTP/1.1" 200 -
+[ 2026-05-10 15:04:19,925 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 15:04:19] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[ 2026-05-10 15:04:20,003 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 15:04:20] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+[ 2026-05-10 15:04:56,064 ] PDFChatbot - INFO - User logged in: admin
+[ 2026-05-10 15:04:56,065 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 15:04:56] "POST /api/v1/auth/login HTTP/1.1" 200 -
+[ 2026-05-10 15:05:00,432 ] PDFChatbot - INFO - File saved: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard.pdf
+[ 2026-05-10 15:05:00,432 ] PDFChatbot - INFO - Extracting text from PDF: D:\CCOMADL\PDF SUMMARY PROJECT\ml-project\src\prediction_test_file\Test_PDF_Hard.pdf
+[ 2026-05-10 15:05:00,609 ] PDFChatbot - INFO - Extracted 3 pages, 2308 chars
+[ 2026-05-10 15:05:00,610 ] PDFChatbot - INFO - Session created: 53277007-9ac3-4d17-9ffb-8b0804c74879
+[ 2026-05-10 15:05:00,611 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 15:05:00] "POST /api/v1/upload HTTP/1.1" 200 -
+[ 2026-05-10 15:05:03,689 ] PDFChatbot - INFO - Text chunked into 1 chunks
+[ 2026-05-10 15:05:03,689 ] PDFChatbot - INFO - Summarizing 1 chunks (after noise cleaning)
+[ 2026-05-10 15:05:03,689 ] PDFChatbot - INFO - Summarizing chunk 1
+[ 2026-05-10 15:05:10,926 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 15:05:10] "GET /api/v1/summarize/53277007-9ac3-4d17-9ffb-8b0804c74879 HTTP/1.1" 200 -
+[ 2026-05-10 15:05:39,113 ] PDFChatbot - INFO - QA answered (raw_score=0.8693, displayed=86.9%, src=document): Dhaka
+[ 2026-05-10 15:05:42,551 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 15:05:42] "POST /api/v1/ask/53277007-9ac3-4d17-9ffb-8b0804c74879 HTTP/1.1" 200 -
+[ 2026-05-10 15:05:58,273 ] PDFChatbot - INFO - QA answered (raw_score=0.3428, displayed=34.3%, src=document): the largest mangrove forest in the world
+[ 2026-05-10 15:05:58,991 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 15:05:58] "POST /api/v1/ask/53277007-9ac3-4d17-9ffb-8b0804c74879 HTTP/1.1" 200 -
+[ 2026-05-10 15:06:13,784 ] PDFChatbot - INFO - QA: no confident answer found (best_score=0.0085)
+[ 2026-05-10 15:06:13,785 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 15:06:13] "POST /api/v1/ask/53277007-9ac3-4d17-9ffb-8b0804c74879 HTTP/1.1" 200 -
+[ 2026-05-10 15:06:31,205 ] PDFChatbot - INFO - QA: no confident answer found (best_score=0.0003)
+[ 2026-05-10 15:06:31,206 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 15:06:31] "POST /api/v1/ask/53277007-9ac3-4d17-9ffb-8b0804c74879 HTTP/1.1" 200 -
+[ 2026-05-10 15:06:41,334 ] PDFChatbot - INFO - [Memory] Set 'Abdul' \u2192 'a student'
+[ 2026-05-10 15:06:41,334 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 15:06:41] "POST /api/v1/ask/53277007-9ac3-4d17-9ffb-8b0804c74879 HTTP/1.1" 200 -
+[ 2026-05-10 15:06:46,977 ] PDFChatbot - INFO - [Memory] Set 'Pollock' \u2192 'a teacher'
+[ 2026-05-10 15:06:46,977 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 15:06:46] "POST /api/v1/ask/53277007-9ac3-4d17-9ffb-8b0804c74879 HTTP/1.1" 200 -
+[ 2026-05-10 15:06:57,432 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 15:06:57] "POST /api/v1/ask/53277007-9ac3-4d17-9ffb-8b0804c74879 HTTP/1.1" 200 -
+[ 2026-05-10 15:07:22,697 ] PDFChatbot - INFO - [Memory] Deleted 1 entries for 'abdul credentials'
+[ 2026-05-10 15:07:22,698 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 15:07:22] "POST /api/v1/ask/53277007-9ac3-4d17-9ffb-8b0804c74879 HTTP/1.1" 200 -
+[ 2026-05-10 15:07:34,403 ] PDFChatbot - INFO - QA: no confident answer found (best_score=0.0007)
+[ 2026-05-10 15:07:34,403 ] werkzeug - INFO - 127.0.0.1 - - [10/May/2026 15:07:34] "POST /api/v1/ask/53277007-9ac3-4d17-9ffb-8b0804c74879 HTTP/1.1" 200 -

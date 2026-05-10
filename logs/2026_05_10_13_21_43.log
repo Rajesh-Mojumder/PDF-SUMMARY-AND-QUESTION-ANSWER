@@ -1,0 +1,8 @@
+[ 2026-05-10 13:21:47,520 ] PDFChatbot - INFO - Starting PDF Chatbot Backend...
+[ 2026-05-10 13:21:47,543 ] werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.101:5000
+[ 2026-05-10 13:21:47,543 ] werkzeug - INFO - [33mPress CTRL+C to quit[0m
+[ 2026-05-10 13:21:47,545 ] werkzeug - INFO -  * Restarting with stat
+[ 2026-05-10 13:24:30,581 ] werkzeug - INFO -  * Restarting with stat
